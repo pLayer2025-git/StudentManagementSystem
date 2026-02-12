@@ -30,5 +30,4 @@ Each student object contains:
 - **Grade**
 
 
-git clone https://github.com/<username>/StudentManagementSystem.git
-cd StudentManagementSystem
+
